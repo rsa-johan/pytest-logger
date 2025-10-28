@@ -1,0 +1,18 @@
+[project]
+name = "pytest-logger"
+version = "0.0.1"
+authors = [
+    { name="Sanjay Adithyaa" }
+]
+description = "Logging test and step"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = [ "LICENSE" ]
+
+[project.urls]
+Homepage = "https://github.com/rsa-johan/pytest-logger"
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
